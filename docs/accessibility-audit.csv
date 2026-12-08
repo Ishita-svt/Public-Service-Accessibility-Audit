@@ -1,0 +1,6 @@
+Issue,Evidence,Severity,Remediation,Owner,Status
+Missing alternative text,Pending image inspection,High,Add meaningful alt text,Frontend,Unverified
+Insufficient contrast,Pending Lighthouse measurement,High,Meet WCAG contrast thresholds,Design,Unverified
+Invisible keyboard focus,Pending Tab test,High,Add visible focus styles,Frontend,Unverified
+Incorrect heading hierarchy,Pending DOM inspection,Medium,Use logical semantic headings,Frontend,Unverified
+Missing form labels,Pending accessible name inspection,High,Associate labels with inputs,Frontend,Unverified
