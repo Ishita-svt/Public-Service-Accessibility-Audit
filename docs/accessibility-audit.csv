@@ -1,6 +1,6 @@
-Issue,Evidence,Severity,Remediation,Owner,Status
-Missing alternative text,Pending image inspection,High,Add meaningful alt text,Frontend,Unverified
-Insufficient contrast,Pending Lighthouse measurement,High,Meet WCAG contrast thresholds,Design,Unverified
-Invisible keyboard focus,Pending Tab test,High,Add visible focus styles,Frontend,Unverified
-Incorrect heading hierarchy,Pending DOM inspection,Medium,Use logical semantic headings,Frontend,Unverified
-Missing form labels,Pending accessible name inspection,High,Associate labels with inputs,Frontend,Unverified
+ID,Issue,Component,Evidence,Severity,Priority,Recommendation,Owner,Status
+1,Incorrect ARIA hierarchy,Top Bar Service List,div#topBarServiceList,High,P1,Correct ARIA parent roles,Frontend Developer,Open
+2,Incorrect ARIA hierarchy,Footer Navigation,footerCategoryList and footerMyGovernmentList,High,P1,Correct semantic navigation hierarchy,Frontend Developer,Open
+3,Insufficient color contrast,Government Service Cards,Lighthouse flagged service tile labels,High,P1,Maintain accessible text contrast,UI Designer,Open
+4,Insufficient color contrast,Online Services Description,Lighthouse flagged description text,High,P1,Improve foreground and background colors,UI Designer,Open
+5,Invalid HTML list structure,News Cards and Footer,li#newsCardList and footer list items,Medium,P2,Use valid list parent elements,Frontend Developer,Open
